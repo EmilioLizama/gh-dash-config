@@ -1,3 +1,9 @@
+keybindings:
+  prs:
+    - key: C
+      name: code review
+      command: "tmux new-window -c {{.RepoPath}} 'nvim -c \":silent Octo pr edit {{.PrNumber}}\"'"
+
 prSections:
     - title: My Pull Requests
       filters: is:open author:@me
@@ -81,7 +87,7 @@ defaults:
                 width: 20
                 hidden: true
     refetchIntervalMinutes: 30
-keybindings: {}
+# keybindings: {}
 repoPaths: {}
 theme:
     ui:
